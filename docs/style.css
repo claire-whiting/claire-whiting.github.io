@@ -115,7 +115,10 @@ h3 { font: 600 1.0625rem/1.35 var(--sans); margin: 0 0 0.35rem; }
 
 .topics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 3rem; }
 .topics p { margin: 0; }
-.topics .topic-link { margin-top: 0.5rem; font: 500 0.9375rem/1.4 var(--sans); }
+.cite { margin: 0.6rem 0 0; font: 400 0.875rem/1.5 var(--sans); color: var(--muted); }
+.topics .cite { margin-top: 0.6rem; }
+.demo .cite { margin: 1rem 0 0; }
+.cite a { font-weight: 500; }
 
 .feature {
   background: var(--spruce);
